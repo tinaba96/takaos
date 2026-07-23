@@ -20,11 +20,46 @@ Claude Codeを頭脳として使い、単語を「対話 → 理解 → 記憶 �
 
 ## セットアップ
 
+### 前提条件
+
+- [Node.js](https://nodejs.org/) v18 以上（npm 同梱）
+- [Claude Code](https://claude.com/claude-code)（対話・出題・採点の頭脳として使用）
+
+### インストール
+
 ```bash
-cd /path/to/takaos
+git clone git@github.com:tinaba96/takaos.git
+cd takaos
 npm install
 npm run build
-npm link
+npm link        # `vocab` コマンドをグローバルに登録
+```
+
+動作確認：
+
+```bash
+vocab status
+# => {"total":0,"due":0,"mastered":0} のようなJSONが出ればOK
+```
+
+### 学習を始める
+
+リポジトリのディレクトリで Claude Code を起動するだけ：
+
+```bash
+cd takaos
+claude
+```
+
+リポジトリ内の `CLAUDE.md` が学習ワークフロー（説明 → 保存 → 出題 → 採点 → スコア更新）の指示書になっており、Claude Code が自動で読み込む。
+
+学習データは各ユーザーのホームディレクトリ（`~/.takaos/vocab.jsonl`）に保存されるため、リポジトリには含まれない。自分の単語帳は自分のマシンだけに残る。
+
+### アンインストール
+
+```bash
+npm unlink -g takaos   # vocab コマンドを解除
+rm -rf ~/.takaos       # 学習データも消す場合
 ```
 
 ## 使い方
