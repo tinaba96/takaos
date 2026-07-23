@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local tool state (may contain session logs / local settings)
+.omc/
+.claude/settings.local.json
+
+# OS
+.DS_Store
