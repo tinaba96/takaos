@@ -1,7 +1,7 @@
 {
   "name": "takaos",
   "version": "0.1.0",
-  "description": "Vocabulary Learning OS - powered by Claude",
+  "description": "Memory OS for Claude Code — AI-taught, AI-graded spaced repetition for any language and any subject",
   "main": "dist/cli.js",
   "type": "module",
   "bin": {
@@ -13,10 +13,16 @@
     "start": "node dist/cli.js"
   },
   "keywords": [
+    "spaced-repetition",
+    "flashcards",
+    "sm-2",
+    "anki",
     "vocabulary",
     "learning",
-    "spaced-repetition",
-    "claude"
+    "memorization",
+    "claude",
+    "claude-code",
+    "ai"
   ],
   "author": "",
   "license": "ISC",
